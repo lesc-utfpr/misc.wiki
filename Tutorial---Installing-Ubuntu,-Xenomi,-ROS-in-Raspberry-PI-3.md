@@ -35,7 +35,7 @@ https://ubuntu-mate.org/download/
 To install ROS 1, follow the path described in: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 # Installing ROS 2
-Until this time, to install ROS 2 in Raspberry PI it is necessary compile it. The Rasberry PI3 does not have enough memory to compile, to avoid this problem:
+At the time this tutorial was written, ROS 2 must be compiled manually in order to install it on Raspberry PI. The Rasberry PI3 does not have enough memory to compile, to avoid this problem:
 1. reboot your Raspberry PI 
 1. add swap memory with a pen-drive
 
@@ -47,7 +47,7 @@ Until this time, to install ROS 2 in Raspberry PI it is necessary compile it. Th
 
 ## Compiling ROS 2:
 1. Follow the path described in https://github.com/ros2/ros2/wiki/Linux-Development-Setup
-Before to start the compilation step (colcon build --symlink-install), to save memory, close all applications that are not needed, such as browser or another terminal windows.
+Before starting the compilation step (i.e. colcon build --symlink-install), to save memory, close all applications that are not needed, such as browser or another terminal windows.
 
 ![](https://i.imgur.com/29MbKj2.jpg)
 
