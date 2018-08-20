@@ -3,7 +3,7 @@
 **Author: Evandro Sestrem**
 
 This is a brief tutorial on how to install and run the Robot Operating System (ROS) (versions 1 and 2) on a Raspberry PI 3 model B running Ubuntu 16.04 with Xenomai 3.06.
-The tutorial includes the installation and setup of Ubuntu 16.04, Xenomai 3.06 and ROS. The installation steps are well described in other places.
+The tutorial includes the installation and setup of Ubuntu 16.04, Xenomai 3.06 and ROS. Some of these installation steps are well described in other places.
 
 
 # Ubuntu Image
