@@ -1,3 +1,0 @@
-#Drones de Competição
-
-Atualmente 
