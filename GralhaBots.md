@@ -1,10 +1,10 @@
 # GralhaBots
 Somos um time de competição de drones.
 
-#Drone
+# Drone
 Nosso drone foi
 
-##Hardware
+## Hardware
 O hardware do drone consiste em diversos componentes, alguns são necessários para o funcionamento do drone: 
 - Pixhawk 4
 - Power Module
@@ -16,4 +16,4 @@ Outros trabalham juntos para melhorar a estabilidade e proporcionar o vôo auton
 - RealSense
 - Optflow
 
- ###Pixhawk4
+ ### Pixhawk4
