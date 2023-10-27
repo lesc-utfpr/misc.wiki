@@ -8,6 +8,8 @@ In particular, LESC has recently made efforts in the application of Unmanned (se
 
 # Index
 
+## Gralha Bots
+[Gralha Bots](https://github.com/lesc-utfpr/misc/wiki/GralhaBots) é o nosso grupo de drones de competição.
 ## Documents
 
 ## Tutorials
