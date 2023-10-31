@@ -27,3 +27,12 @@ A pixhawk4 vem com diversos sensores que auxiliam na sua odometria, são alguns 
 - Giroscópio, possibilita a medição de rotação relativa do drone
 - Acelerômetro, provê a medição de aceleração do drone
 
+## Jetson Nano
+Para a execução do controle em tempo hábil é necessário uma capacidade de processamento que não está presente na pixhawk4, por isso utilizamos a jetson nano "onboard" para executar o processamento mais intensivo requisitado pelo ros e pela visão computacional.
+Na jetson nano são conectados o optflow, o lidar e a realsense. Ela coleta os dados desses sensores, os processa e os envia por meio da biblioteca mavros esses dados para a pixhawk4, que executa os comandos e faz o controle dos motores.
+
+### ESC's
+ESC(Eletronic Speed Controler) é um componente essêncial para o funcionamento do drone,
+
+## ESC's
+Após a pixhawk4 receber os dados dos sensores 
