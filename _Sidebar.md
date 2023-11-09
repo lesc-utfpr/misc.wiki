@@ -5,3 +5,5 @@
 [Projects]()
 
 [Gralha Bots](GralhaBots)
+
+[Problemas Comuns](Solucoes_de_Problemas)
