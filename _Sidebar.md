@@ -6,4 +6,6 @@
 
 [Gralha Bots](GralhaBots)
 
+[Tutorial](Tutorial)
+
 [Problemas Comuns](Solucoes_de_Problemas)
