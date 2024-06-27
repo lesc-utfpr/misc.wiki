@@ -40,7 +40,8 @@ Número de células = $11.2v/3.7v=3$
 - Tensão Máxima =  $3*4.2v=12.6v$ 
 - Tensão Nominal = $3*3.7v=11.2v$
 - Tensão Mínima =  $3*3.2V=9.6v$
-Logo, você deve carregar essa bateria até 12.6V e, de preferência carrega-la quando chegar a 11.2v para aumento da longevidade. Sendo que abaixo de 9.6v as chances da bateria ser danificada permanentemente aumentam exponencialmente.
+
+Logo, você deve carregar essa bateria até 12.6V e, de preferência, usa-la até a tensoa chegar a 11.2v e, após isso, carrega-la novamente para aumento da longevidade. Sendo que abaixo de 9.6v as chances da bateria ser danificada permanentemente aumentam exponencialmente.
 
 
 ### O que é um C
